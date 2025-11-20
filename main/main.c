@@ -28,7 +28,7 @@ static SemaphoreHandle_t sem_lista;
 
 /* 5 redes seguras (exigência do trabalho) */
 static const char *redes_ok[] = {
-    "Coraline",
+    "Rede1",
     "Rede2",
     "Rede3",
     "Rede4",

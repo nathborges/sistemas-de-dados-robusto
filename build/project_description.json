@@ -1,7 +1,7 @@
 {
     "version":            "1.2",
     "project_name":       "hello_world",
-    "project_version":    "7cded19-dirty",
+    "project_version":    "3108d42-dirty",
     "project_path":       "C:/Users/Adm/Downloads/hello_world",
     "idf_path":           "C:/Users/Adm/esp/v5.5/esp-idf",
     "build_dir":          "C:/Users/Adm/Downloads/hello_world/build",
